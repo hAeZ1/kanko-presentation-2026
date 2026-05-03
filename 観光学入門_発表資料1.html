@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>サステナビリティ観光学 プレゼン資料</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* ==================================================
+           Core Setup
+           ================================================== */
+        :root {
+            --bg-color: #F8F6F0;
+            --primary-color: #1E352F; 
+            --secondary-color: #3A4542;
+            --accent-color: #D4A373; 
+            --tile-bg: #FFFFFF;
+            --border-color: #E6E2D6;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            background-color: #EAE6D9;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0;
+            padding: 40px 0;
+            font-family: 'Noto Sans JP', sans-serif;
+            gap: 60px;
+        }
+
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-color);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.12);
+            border-radius: 16px;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            position: relative;
+        }
+
+        h1, h2, h3 { font-family: 'Shippori Mincho', serif; color: var(--primary-color); margin: 0; }
+        p, li { color: var(--secondary-color); font-size: 21px; line-height: 1.65; }
+
+        .slide-title { font-size: 44px; padding: 50px 80px 0 80px; font-weight: 700; letter-spacing: 0.03em; }
+        .content-area { padding: 30px 80px 40px 80px; flex-grow: 1; display: flex; flex-direction: column; justify-content: flex-start; }
+
+        /* Text Styles */
+        strong { color: var(--primary-color); font-weight: 700; }
+        
+        /* Title Layout */
+        .title-layout { height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 60px; background: var(--primary-color); }
+        .title-layout h1 { color: var(--bg-color); font-size: 58px; line-height: 1.4; margin-bottom: 35px; border-bottom: 3px solid var(--accent-color); padding-bottom: 25px; }
+        .title-layout .subtitle { color: var(--border-color); font-size: 26px; line-height: 1.6; letter-spacing: 0.05em; }
+
+        /* Bleed Layout (Split View) */
+        .bleed-image-layout { display: grid; grid-template-columns: 1fr 1fr; }
+        .bleed-image-layout > .content-container { padding: 60px 40px 60px 80px; height: 100%; display: flex; flex-direction: column; justify-content: center; }
+        .bleed-image-layout .slide-title { padding: 0; margin-bottom: 30px; }
+
+        .img-box { width: 100%; height: 100%; background: #eee; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+        .img-box img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* Cards/Tiles */
+        .tile { flex: 1; background: var(--tile-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 30px 25px; display: flex; flex-direction: column; }
+        .tile .icon { font-size: 40px; color: var(--accent-color); margin-bottom: 15px; }
+        .tile h3 { font-size: 21px; margin-bottom: 12px; border-bottom: 2px solid var(--bg-color); padding-bottom: 8px; }
+        .tile p { font-size: 17px; line-height: 1.6; }
+
+        /* List Items */
+        .bullet-list { list-style: none; padding: 0; margin: 0; }
+        .bullet-list li { padding-left: 65px; position: relative; margin-bottom: 25px; }
+        .bullet-list i { position: absolute; left: 0; top: 4px; font-size: 32px; color: var(--accent-color); }
+        .bullet-list .list-label { color: var(--primary-color); font-size: 24px; display: block; margin-bottom: 6px; font-weight: 700; font-family: 'Shippori Mincho', serif; }
+
+        /* Section Break Layout */
+        .section-title-layout { height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 80px; background: var(--primary-color); }
+        .section-title-layout h2 { color: var(--bg-color); font-size: 52px; margin-bottom: 40px; line-height: 1.3; }
+        .section-title-layout p { color: var(--border-color); font-size: 24px; max-width: 900px; text-align: left; line-height: 1.7; }
+
+        /* QA/Footer */
+        .qa-layout { text-align: center; height: 100%; display: flex; flex-direction: column; justify-content: center; padding: 40px 80px; }
+        .footer-references { text-align: left; background: #F0EDE4; padding: 25px 40px; border-radius: 12px; border: 1px solid var(--border-color); margin-top: 30px; }
+        .ref-list { font-size: 13px; color: #555; line-height: 1.5; }
+        .ref-list p { margin-bottom: 8px; font-size: 13px; color: #555; }
+    </style>
+</head>
+<body>
+
+    <!-- Slide 1: Title -->
+    <div class="slide-container">
+        <div class="title-layout">
+            <h1>観光業界が今注目すべきトレンドと<br>必要な取り組み</h1>
+            <p class="subtitle">オフシーズンの再定義と参加型・通年型観光の展開<br><br>サステナビリティ観光学部 1回生</p>
+        </div>
+    </div>
+
+    <!-- Slide 2: Overview -->
+    <div class="slide-container bleed-image-layout">
+        <div class="content-container">
+            <h2 class="slide-title">オーバーツーリズムと<br>新たな潮流</h2>
+            <div class="content-area" style="padding:0;">
+                <p>特定の観光地や季節などに需要が集中することで、<strong>公共サービスの麻痺</strong>や、<strong>地域住民の生活コスト上昇</strong>などのオーバーツーリズム問題が深刻化しています。</p>
+                <p style="margin: 20px 0;">このように需要が偏ってしまう現状において、今最も注目すべきトレンドは<strong>「オフシーズンの重要性」</strong>であると指摘できます。</p>
+                <p>そして、それに伴ってこれから必要な取り組みは<strong>「参加型体験と通年型観光商品の発展」</strong>です。</p>
+            </div>
+        </div>
+        <div class="img-box">
+            <img src="https://www.travelcaffeine.com/wp-content/uploads/2025/05/crowds-higashiyama-kiyomizudera-temple-kyoto-japan-1058.jpg" alt="">
+        </div>
+    </div>
+
+    <!-- Slide 3: Significance -->
+    <div class="slide-container">
+        <h2 class="slide-title">オフシーズンの経済的・社会的意義</h2>
+        <div class="content-area">
+            <div style="display:flex; gap:30px; margin-top: 10px;">
+                <div class="tile">
+                    <h3>インフラ保護と快適性の維持</h3>
+                    <p>繁忙期の観光客集中は交通渋滞等を引き起こし、地域住民の日常生活圏での移動すら困難にします。</p>
+                    <p style="margin-top: 10px;">オフシーズンへ観光客を分散させることで、年間を通じて安定したインフラを保つことが可能になり、<strong>地域住民と観光客の双方の快適性</strong>を保つことができます。</p>
+                </div>
+                <div class="tile">
+                    <h3>本来の魅力の回復</h3>
+                    <p>京都などの常に人に溢れる観光地では、かつて「文化と静けさの舞台」であった四季の情緒をゆっくり楽しむことが困難になりつつあります。</p>
+                    <p style="margin-top: 10px;">混雑度合いを下げることは、その土地が持つ<strong>本来の景観や魅力を回復</strong>させるために不可欠です。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 4: Dilemma -->
+    <div class="slide-container">
+        <h2 class="slide-title">地域住民のジレンマ</h2>
+        <div class="content-area">
+            <div style="display:flex; gap:50px; align-items: flex-start; margin-top: 10px;">
+                <div class="bullet-list" style="flex:1.4;">
+                    <li><i class="fa-solid fa-ghost"></i><span class="list-label">ゴーストタウン化のリスク</span> オフシーズンには観光客が減少し、ビジネスとして成り立たないため「住民が置き去りにされている」という課題が生じます(Lougari,2026)。</li>
+                    <li><i class="fa-solid fa-bed"></i><span class="list-label">通年観光への拒否感</span> 一方で「6ヶ月働けば十分。残りは休みたい」と、住民自身が通年での観光地化を望んでいないケースも存在します(Ruggieri,2026)。</li>
+                    <li><i class="fa-solid fa-scale-balanced"></i><span class="list-label">解決すべき課題</span> 地域住民の意志は尊重されるべきですが、オーバーツーリズムの解消も必須です。これらを両立するアプローチが求められます。</li>
+                </div>
+                <div class="img-box" style="flex:1; border-radius: 12px; height: 440px;">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80&w=800" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 5: Initiatives 1 (最新テキストに差し替え) -->
+    <div class="slide-container">
+        <h2 class="slide-title">これから必要な取り組み ①</h2>
+        <div class="content-area">
+            <div style="display:flex; gap:25px; margin-top: 10px;">
+                <div class="tile">
+                    <div class="icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <h3>地域内での需要分散</h3>
+                    <p>清水寺周辺などの一極集中エリアにおいて、「隠れた名所巡り」や「景品付きスタンプラリー」等の参加型ツアーを導入し、京都内の他エリアへ観光客を分散させます。</p>
+                </div>
+                <div class="tile">
+                    <div class="icon"><i class="fa-solid fa-hands-holding-circle"></i></div>
+                    <h3>住民生活に関わる体験</h3>
+                    <p>オリーブ収穫など、地域の労働を補助する<strong>「ボランティア・ツーリズム」</strong>。テーマ性があり地域活動の助けとなる体験により、少人数の受け入れでゴーストタウン化を防ぎます。</p>
+                </div>
+                <div class="tile">
+                    <div class="icon"><i class="fa-solid fa-masks-theater"></i></div>
+                    <h3>地域に根ざした文化体験</h3>
+                    <p>伝統工芸体験や地域の料理教室など。特定の自然現象に依存せず<strong>年間を通じて提供可能</strong>であり、季節的な制約を受けにくい特徴があります。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 6: Initiatives 2 -->
+    <div class="slide-container bleed-image-layout">
+        <div class="content-container">
+            <h2 class="slide-title">これから必要な取り組み ②</h2>
+            <div class="content-area" style="padding:0;">
+                <p>アドベンチャーツーリズム(AT)をはじめとする体験型観光を好む層は、一人あたりの消費額が大きく、消費先も地域事業者に分散するため<strong>地域経済への波及効果が絶大</strong>です。</p>
+                <p style="margin: 20px 0;">また、富山県八尾町「おわら風の盆」のように、祭事が行われない閑散期に、外部機関からの要請に応じる形で技術習得プログラムを受け入れる事例があります。</p>
+                <p>これは地域側が受け入れの可否や規模を判断できる<strong>「限定的な開放」</strong>であり、通年観光を望まない住民の意志を尊重するうえで極めて重要です。</p>
+            </div>
+        </div>
+        <div class="img-box">
+            <img src="https://images.squarespace-cdn.com/content/v1/5cb09473755be259f904d128/1725359593337-PB5MIRI94GNIAY78CDZR/Owara+Kaze+No+Bon.jpg?format=2500w" alt="">
+        </div>
+    </div>
+
+    <!-- Slide 7: Conclusion -->
+    <div class="slide-container">
+        <div class="section-title-layout">
+            <h2>持続可能な観光への転換</h2>
+            <p>
+                オフシーズンを単なる閑散期ではなく、<br>
+                <strong style="color: #FFFFFF;">「より本質的な地域理解と限定的な観光体験の機会」</strong>として再定義することが求められます。<br><br>
+                単なる需要の穴埋めではなく、地域住民の権利と環境を尊重しつつ、経済基盤を維持することこそが、これからの観光業界に不可欠な取り組みです。
+            </p>
+        </div>
+    </div>
+
+    <!-- Slide 8: Thank you (引用文献を更新) -->
+    <div class="slide-container">
+        <div class="qa-layout">
+            <div>
+                <p style="font-size:36px; color:var(--accent-color); font-family:serif; font-style:italic; margin-bottom: 5px;">Thank you</p>
+                <h2 style="font-size:56px; letter-spacing: 0.05em;">ご清聴ありがとうございました</h2>
+            </div>
+            <div class="footer-references">
+                <h3 style="font-size:18px; margin-bottom:12px; border-left:4px solid var(--accent-color); padding-left:15px; font-family: 'Noto Sans JP', sans-serif;">引用文献</h3>
+                <div class="ref-list">
+                    <p>・本屋さん(2025)「京都は観光地である前に、文化と静けさの舞台でした。」『本屋さん』(オンライン)2026年5月3日アクセス</p>
+                    <p>・Lougari, M. (2026, April 11). Managing Seasonality in Small Island Destinations [International Webinar]. SCoT webinars.</p>
+                    <p>・Ruggieri, G. (2026, April 11). Managing Seasonality in Small Island Destinations [International Webinar]. SCoT webinars.</p>
+                    <p>・Vafadari, K. (2026, April 11). Managing Seasonality in Small Island Destinations [International Webinar]. SCoT webinars.</p>
+                    <p>・観光庁(2022)「【アドベンチャーツーリズムナレッジ集別冊】海外調査結果」『観光庁ホームページ』(オンライン)2026年5月4日アクセス</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
